@@ -1,8 +1,6 @@
-# Error Handling
-
 All errors in **ytsearch.js** are standardized using the `YtSearchError` class. This allows you to handle errors programmatically and access metadata for debugging.
 
-## Example
+# Example
 
 ```js
 import { searchYouTube } from 'ytsearch.js';
@@ -20,7 +18,7 @@ searchYouTube('invalid query', { type: 'video' })
   });
 ```
 
-## Possible Error Codes
+# Possible Error Codes
 
 * `INVALID_QUERY` - Empty or invalid search query
 * `INVALID_TYPE` - Invalid search type option
