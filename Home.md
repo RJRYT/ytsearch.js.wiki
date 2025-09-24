@@ -1,15 +1,3 @@
-# Table of Contents
-
-1. [Introduction](Home)
-2. [Getting Started](Getting-Started)
-3. [searchYouTube API](searchYouTube-API)
-4. [getPlaylistItems API](getPlaylistItems-API)
-5. [getVideoDetails API](getVideoDetails-API)
-6. [Error Handling](Error-Handling)
-7. [Examples](Examples)
-
----
-
 # Introduction
 
 **ytsearch.js** is a lightweight Node.js library to fetch YouTube **videos, channels, playlists, movies, and live streams** without using the official YouTube API. It provides:
@@ -20,3 +8,15 @@
 * Standardized error handling with `YtSearchError`
 
 For full documentation, navigate through the pages listed in the Table of Contents.
+
+---
+
+# Table of Contents
+
+1. [Introduction](Home)
+2. [Getting Started](Getting-Started)
+3. [searchYouTube API](searchYouTube-API)
+4. [getPlaylistItems API](getPlaylistItems-API)
+5. [getVideoDetails API](getVideoDetails-API)
+6. [Error Handling](Error-Handling)
+7. [Examples](Examples)
