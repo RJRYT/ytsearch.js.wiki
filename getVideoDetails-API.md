@@ -1,12 +1,10 @@
-# getVideoDetails API
-
-## Overview
+# Overview
 
 `getVideoDetails(videoID: string): Promise<VideoDetailsResult>`
 
 Fetch detailed metadata for a specific YouTube video by its **video ID**.
 
-## Returns
+# Returns
 
 Returns `VideoDetailsResult` object:
 
@@ -16,7 +14,7 @@ Returns `VideoDetailsResult` object:
 * `likes`, `likesShort`
 * `isLive`, `isPrivate`, `isUnlisted`, `category`, `allowRatings`
 
-## Example
+# Example
 
 ```js
 const details = await getVideoDetails('dQw4w9WgXcQ');
