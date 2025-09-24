@@ -1,17 +1,15 @@
-# getPlaylistItems API
-
-## Overview
+# Overview
 
 `getPlaylistItems(playlistId: string, limit?: number): Promise<PlaylistDetailsResult>`
 
 Fetch a **YouTube playlist** with metadata, videos, and paginated access.
 
-## Parameters
+# Parameters
 
 * `playlistId` (string) - Required. YouTube playlist ID.
 * `limit` (number) - Optional. Number of videos per user-facing page (default 50). Must be 10–100.
 
-## Returns
+# Returns
 
 Returns `PlaylistDetailsResult` object:
 
@@ -20,7 +18,7 @@ Returns `PlaylistDetailsResult` object:
 * `metadata`: Includes ytPage, ytPageSize, userPage, userPageSize, hasNextPage, totalVideos, resultRange, expectedPages
 * `nextPage()`: Async function to fetch next page of videos or null if no more
 
-## Example
+# Example
 
 ```js
 const playlist = await getPlaylistItems('PL4QNnZJr8sRPEJPqe7jZnsLPTBu1E3nIY', 50);
