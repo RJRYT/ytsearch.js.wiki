@@ -1,12 +1,10 @@
-# searchYouTube API
-
-## Overview
+# Overview
 
 `searchYouTube(query: string, options?: SearchOptions): Promise<SearchResult[]>`
 
 Fetch YouTube **videos, channels, playlists, movies, or live streams** using a simple wrapper.
 
-## Options
+# Options
 
 ```ts
 interface SearchOptions {
@@ -16,7 +14,7 @@ interface SearchOptions {
 }
 ```
 
-## Returns
+# Returns
 
 Returns a structured `SearchResult` object:
 
@@ -24,7 +22,7 @@ Returns a structured `SearchResult` object:
 * `metadata`: includes ytPage, userPage, resultRange, estimatedResults, hasNextPage, etc.
 * `nextPage()`: fetch the next page of results
 
-## Example
+# Example
 
 ```js
 const results = await searchYouTube('lofi hip hop', { type: 'video', limit: 10 });
