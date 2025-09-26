@@ -11,6 +11,7 @@ The following types are available for direct import from the package:
 ```ts
 import type {
   SearchOptions,
+  PlaylistOptions,
   SearchType,
   SortType,
   Thumbnail,
