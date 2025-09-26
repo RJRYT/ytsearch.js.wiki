@@ -1,5 +1,7 @@
 # Ytsearch.js
 
+---
+
 1. [**Introduction**](Home)
 
 2. [**Getting Started**](Getting-Started)
@@ -15,5 +17,3 @@
 7. [**TypeScript Usage Guide**](TypeScript-Usage-Guide)
 
 8. [**Examples**](Examples)
-
----
