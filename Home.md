@@ -19,4 +19,5 @@ For full documentation, navigate through the pages listed in the Table of Conten
 4. [getPlaylistItems API](getPlaylistItems-API)
 5. [getVideoDetails API](getVideoDetails-API)
 6. [Error Handling](Error-Handling)
-7. [Examples](Examples)
+7. [TypeScript Usage Guide](TypeScript-Usage-Guide)
+8. [Examples](Examples)
